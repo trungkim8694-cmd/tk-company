@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "首页",
+    "concept": "概念",
+    "gallery": "娱乐",
+    "menu": "菜单",
+    "access": "预约",
+    "company": "公司"
+  },
+  "hero": {
+    "title": "THE CHILL",
+    "subtitle": "顶级台球与绝佳美食。\n在这里体验高品质时光。",
+    "cta": "查看店铺信息"
+  },
+  "concept": {
+    "title": "CONCEPT",
+    "subtitle": "体验非日常的顶级空间",
+    "desc1": "由 TK 株式会社运营的「THE CHILL」是一家新型态的娱乐餐厅，您可在此同时享受顶级的台球设施和正宗的美食。",
+    "desc2": "远离日常的喧嚣，在精致奢华的空间中，与重要的人共度特别的时光。",
+    "desc3": "从纯粹的用餐到包场派对、娱乐体验，我们提供满足客户多样化需求的顶级服务。",
+    "hours": "营业时间",
+    "hours_val": "10:00 - 05:00\n全年无休",
+    "access": "地址",
+    "access_val": "埼玉县川口市并木3丁目13番4\nDaito Building 2-203",
+    "contact": "联系方式"
+  },
+  "gallery": {
+    "title": "AMUSEMENT",
+    "subtitle": "台球空间",
+    "pricing_title": "台球收费标准",
+    "pricing_person": "1人",
+    "pricing_price": "600日元",
+    "pricing_unit": "/ 小时",
+    "pricing_note": "※ 我们提供最新的设备和专业的球桌。"
+  },
+  "menu": {
+    "title": "MENU",
+    "subtitle": "极致的美食与美酒"
+  },
+  "reservation": {
+    "title": "RESERVATION & ACCESS",
+    "subtitle": "预约与店铺信息",
+    "online": "在线预约",
+    "name": "姓名",
+    "phone": "电话号码",
+    "people": "预约人数",
+    "time": "预约时间",
+    "submit": "提交预约",
+    "success_title": "预约请求已发送",
+    "success_desc": "我们的工作人员会尽快与您联系。\n请稍候。",
+    "success_btn": "进行其他预约"
+  },
+  "access": {
+    "address_label": "地址",
+    "address_val": "埼玉县川口市并木3丁目13番4\nDaito Building 2-203",
+    "hours_label": "营业时间",
+    "hours_val": "10:00 - 05:00\n(全年无休)",
+    "phone_label": "电话"
+  },
+  "company": {
+    "title": "COMPANY",
+    "breadcrumb_home": "首页",
+    "breadcrumb_company": "公司简介",
+    "building_title": "TK 株式会社 总部大楼",
+    "building_desc": "通过娱乐与餐饮的融合，TK 株式会社为客户提供最高品质的空间与服务。我们致力于成为一家为当地社会做出贡献并不断创造新价值的企业。",
+    "info_title": "公司信息",
+    "info_name_label": "公司名称",
+    "info_name": "TK株式会社",
+    "info_address_label": "所在地",
+    "info_address": "〒332-0034\n埼玉県川口市並木3丁目13番4 ダイトービル2番館203",
+    "info_date_label": "成立时间",
+    "info_date": "令和５年12月２５日",
+    "info_capital_label": "资本金",
+    "info_capital": "900万円",
+    "info_ceo_label": "代表董事",
+    "info_ceo": "中里 嘉孝",
+    "info_license_label": "餐饮营业许可",
+    "info_license": "埼玉県川口市指令保衛食 第2310647号",
+    "info_purpose_label": "业务范围",
+    "contact_title": "联系我们",
+    "contact_desc": "如果您有任何问题或需要咨询，请通过以下表单随时与我们联系。",
+    "contact_name": "姓名",
+    "contact_email": "电子邮箱",
+    "contact_phone": "电话号码",
+    "contact_type": "咨询类型",
+    "contact_type_placeholder": "请选择",
+    "contact_type_option1": "关于服务",
+    "contact_type_option2": "合作/采访",
+    "contact_type_option3": "其他",
+    "contact_message": "留言内容",
+    "contact_submit": "发送消息",
+    "contact_success_title": "消息已成功发送",
+    "contact_success_desc": "感谢您的咨询。\n我们的代表将尽快回复您。",
+    "contact_success_btn": "发送其他消息"
+  },
+  "footer": {
+    "company": "运营: TK 株式会社",
+    "address1": "〒332-0034",
+    "address2": "埼玉县川口市并木3丁目13番4\nDaito Building 2-203",
+    "rights": "© 2024 THE CHILL. 保留所有权利。"
+  },
+  "lang": {
+    "prompt_msg": "您似乎使用的是中文浏览器。您想将网站语言切换为中文吗？",
+    "yes": "是的，切换语言",
+    "no": "不，保留日语"
+  },
+  "meta": {
+    "meta_title": "THE CHILL | TK株式会社",
+    "meta_desc": "位于埼玉县川口市的顶级台球与娱乐餐厅「THE CHILL」"
+  }
+}

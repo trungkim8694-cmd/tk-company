@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "concept": "Concept",
+    "gallery": "Giải trí",
+    "menu": "Thực đơn",
+    "access": "Đặt bàn",
+    "company": "Công ty"
+  },
+  "hero": {
+    "title": "THE CHILL",
+    "subtitle": "Bida cao cấp & Ẩm thực tuyệt hảo.\nTrải nghiệm những khoảnh khắc thượng lưu.",
+    "cta": "Xem thông tin"
+  },
+  "concept": {
+    "title": "CONCEPT",
+    "subtitle": "Không Gian Thượng Lưu Khác Biệt",
+    "desc1": "Được vận hành bởi TK Co., Ltd., 'THE CHILL' là nhà hàng giải trí phong cách mới, nơi bạn có thể đồng thời tận hưởng cơ sở vật chất bida cao cấp và ẩm thực đích thực.",
+    "desc2": "Tránh xa sự hối hả của thường nhật, hãy dành những phút giây đặc biệt bên người thân yêu trong một không gian sang trọng và tinh tế.",
+    "desc3": "Từ bữa ăn thông thường đến tiệc riêng tư hay trải nghiệm giải trí, chúng tôi cung cấp dịch vụ cao cấp đáp ứng mọi nhu cầu đa dạng của khách hàng.",
+    "hours": "Giờ mở cửa",
+    "hours_val": "10:00 - 05:00\nMở cửa quanh năm",
+    "access": "Địa chỉ",
+    "access_val": "3-13-4 Namiki, Kawaguchi, Saitama\nDaito Building 2-203",
+    "contact": "Liên hệ"
+  },
+  "gallery": {
+    "title": "AMUSEMENT",
+    "subtitle": "Không gian Bida",
+    "pricing_title": "Bảng giá Bida",
+    "pricing_person": "1 Người",
+    "pricing_price": "600 Yên",
+    "pricing_unit": "/ giờ",
+    "pricing_note": "* Chúng tôi cung cấp thiết bị hiện đại và bàn chuẩn chuyên nghiệp."
+  },
+  "menu": {
+    "title": "MENU",
+    "subtitle": "Ẩm Thực & Đồ Uống Tuyệt Hảo"
+  },
+  "reservation": {
+    "title": "RESERVATION & ACCESS",
+    "subtitle": "Đặt bàn & Thông tin",
+    "online": "Đặt bàn Trực tuyến",
+    "name": "Họ và Tên",
+    "phone": "Số điện thoại",
+    "people": "Số người",
+    "time": "Thời gian",
+    "submit": "Gửi Yêu Cầu",
+    "success_title": "Đã gửi yêu cầu đặt bàn",
+    "success_desc": "Nhân viên của chúng tôi sẽ liên hệ lại với bạn sớm nhất.\nVui lòng đợi trong giây lát.",
+    "success_btn": "Đặt thêm bàn khác"
+  },
+  "access": {
+    "address_label": "Địa chỉ",
+    "address_val": "3-13-4 Namiki, Kawaguchi, Saitama\nDaito Building 2-203",
+    "hours_label": "Giờ mở cửa",
+    "hours_val": "10:00 - 05:00\n(Mở cửa quanh năm)",
+    "phone_label": "Điện thoại"
+  },
+  "company": {
+    "title": "COMPANY",
+    "breadcrumb_home": "Trang chủ",
+    "breadcrumb_company": "Thông tin công ty",
+    "building_title": "Trụ sở TK Co., Ltd.",
+    "building_desc": "Thông qua sự kết hợp giữa giải trí và ẩm thực, TK Co., Ltd. mang đến cho khách hàng không gian và dịch vụ chất lượng cao nhất. Chúng tôi hướng tới việc trở thành một doanh nghiệp đóng góp cho cộng đồng và không ngừng tạo ra những giá trị mới.",
+    "info_title": "Thông Tin Công Ty",
+    "info_name_label": "Tên công ty",
+    "info_name": "TK株式会社",
+    "info_address_label": "Trụ sở",
+    "info_address": "〒332-0034\n埼玉県川口市並木3丁目13番4 ダイトービル2番館203",
+    "info_date_label": "Thành lập",
+    "info_date": "令和５年12月２５日",
+    "info_capital_label": "Vốn điều lệ",
+    "info_capital": "900万円",
+    "info_ceo_label": "Giám đốc",
+    "info_ceo": "中里 嘉孝",
+    "info_license_label": "Giấy phép kinh doanh",
+    "info_license": "埼玉県川口市指令保衛食 第2310647号",
+    "info_purpose_label": "Ngành nghề",
+    "contact_title": "Liên hệ với chúng tôi",
+    "contact_desc": "Nếu bạn có bất kỳ câu hỏi hay cần tư vấn, vui lòng liên hệ với chúng tôi qua biểu mẫu dưới đây.",
+    "contact_name": "Họ và Tên",
+    "contact_email": "Email",
+    "contact_phone": "Số điện thoại",
+    "contact_type": "Loại yêu cầu",
+    "contact_type_placeholder": "Vui lòng chọn",
+    "contact_type_option1": "Về dịch vụ",
+    "contact_type_option2": "Hợp tác/Phỏng vấn",
+    "contact_type_option3": "Khác",
+    "contact_message": "Nội dung tin nhắn",
+    "contact_submit": "Gửi Tin Nhắn",
+    "contact_success_title": "Đã gửi tin nhắn thành công",
+    "contact_success_desc": "Cảm ơn bạn đã liên hệ.\nĐại diện của chúng tôi sẽ phản hồi bạn trong thời gian sớm nhất.",
+    "contact_success_btn": "Gửi tin nhắn khác"
+  },
+  "footer": {
+    "company": "Vận hành bởi: TK Co., Ltd.",
+    "address1": "〒332-0034",
+    "address2": "3-13-4 Namiki, Kawaguchi, Saitama\nDaito Building 2-203",
+    "rights": "© 2024 THE CHILL. Bảo lưu mọi quyền."
+  },
+  "lang": {
+    "prompt_msg": "Có vẻ như trình duyệt của bạn đang dùng Tiếng Việt. Bạn có muốn chuyển ngôn ngữ trang web sang Tiếng Việt không?",
+    "yes": "Có, chuyển ngôn ngữ",
+    "no": "Không, giữ nguyên"
+  },
+  "meta": {
+    "meta_title": "THE CHILL | Công ty TK",
+    "meta_desc": "Nhà hàng giải trí & bida cao cấp 'THE CHILL' tại Kawaguchi, Saitama."
+  }
+}

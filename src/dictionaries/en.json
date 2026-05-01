@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Home",
+    "concept": "Concept",
+    "gallery": "Amusement",
+    "menu": "Menu",
+    "access": "Reservation",
+    "company": "Company"
+  },
+  "hero": {
+    "title": "THE CHILL",
+    "subtitle": "Premium billiards and exquisite dining.\nExperience quality time here.",
+    "cta": "View Store Info"
+  },
+  "concept": {
+    "title": "CONCEPT",
+    "subtitle": "An Extraordinary Premium Space",
+    "desc1": "Operated by TK Co., Ltd., 'THE CHILL' is a new style entertainment restaurant where you can enjoy premium billiards and authentic cuisine simultaneously.",
+    "desc2": "Escape the daily hustle and bustle, and spend a special moment with your loved ones in a sophisticated luxury space.",
+    "desc3": "From dining to private parties and amusement experiences, we offer premium services to meet our customers' diverse needs.",
+    "hours": "Business Hours",
+    "hours_val": "10:00 - 05:00\nOpen year-round",
+    "access": "Access",
+    "access_val": "3-13-4 Namiki, Kawaguchi, Saitama\nDaito Building 2-203",
+    "contact": "Contact"
+  },
+  "gallery": {
+    "title": "AMUSEMENT",
+    "subtitle": "Billiards Space",
+    "pricing_title": "Billiards Pricing",
+    "pricing_person": "1 Person",
+    "pricing_price": "¥600",
+    "pricing_unit": "/ hour",
+    "pricing_note": "* We provide the latest equipment and professional tables."
+  },
+  "menu": {
+    "title": "MENU",
+    "subtitle": "Exquisite Food & Drinks"
+  },
+  "reservation": {
+    "title": "RESERVATION & ACCESS",
+    "subtitle": "Booking & Store Info",
+    "online": "Online Reservation",
+    "name": "Name",
+    "phone": "Phone",
+    "people": "Number of People",
+    "time": "Date & Time",
+    "submit": "Submit Reservation",
+    "success_title": "Reservation Request Sent",
+    "success_desc": "Our staff will contact you shortly.\nPlease wait a moment.",
+    "success_btn": "Make Another Reservation"
+  },
+  "access": {
+    "address_label": "Address",
+    "address_val": "3-13-4 Namiki, Kawaguchi, Saitama\nDaito Building 2-203",
+    "hours_label": "Business Hours",
+    "hours_val": "10:00 - 05:00\n(Open year-round)",
+    "phone_label": "Phone"
+  },
+  "company": {
+    "title": "COMPANY",
+    "breadcrumb_home": "Home",
+    "breadcrumb_company": "Company Profile",
+    "building_title": "TK Co., Ltd. Headquarters",
+    "building_desc": "Through the fusion of entertainment and dining, TK Co., Ltd. provides customers with the highest quality space and services. We aim to be a company that contributes to the local community and constantly creates new value.",
+    "info_title": "Company Information",
+    "info_name_label": "Company Name",
+    "info_name": "TK株式会社",
+    "info_address_label": "Location",
+    "info_address": "〒332-0034\n埼玉県川口市並木3丁目13番4 ダイトービル2番館203",
+    "info_date_label": "Established",
+    "info_date": "令和５年12月２５日",
+    "info_capital_label": "Capital",
+    "info_capital": "900万円",
+    "info_ceo_label": "CEO",
+    "info_ceo": "中里 嘉孝",
+    "info_license_label": "Restaurant License",
+    "info_license": "埼玉県川口市指令保衛食 第2310647号",
+    "info_purpose_label": "Purpose",
+    "contact_title": "Contact Us",
+    "contact_desc": "If you have any questions or consultations, please feel free to contact us using the form below.",
+    "contact_name": "Name",
+    "contact_email": "Email",
+    "contact_phone": "Phone",
+    "contact_type": "Inquiry Type",
+    "contact_type_placeholder": "Please select",
+    "contact_type_option1": "About Services",
+    "contact_type_option2": "Partnerships/Interviews",
+    "contact_type_option3": "Other",
+    "contact_message": "Message",
+    "contact_submit": "Send Message",
+    "contact_success_title": "Message Sent Successfully",
+    "contact_success_desc": "Thank you for your inquiry.\nOur representative will get back to you shortly.",
+    "contact_success_btn": "Send Another Message"
+  },
+  "footer": {
+    "company": "Operated by: TK Co., Ltd.",
+    "address1": "〒332-0034",
+    "address2": "3-13-4 Namiki, Kawaguchi, Saitama\nDaito Building 2-203",
+    "rights": "© 2024 THE CHILL. All rights reserved."
+  },
+  "lang": {
+    "prompt_msg": "It looks like your browser language is English. Do you want to switch the website language to English?",
+    "yes": "Yes, switch language",
+    "no": "No, keep Japanese"
+  },
+  "meta": {
+    "meta_title": "THE CHILL | TK Co., Ltd.",
+    "meta_desc": "Premium billiards & entertainment restaurant 'THE CHILL' in Kawaguchi, Saitama."
+  }
+}

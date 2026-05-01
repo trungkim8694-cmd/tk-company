@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "concept": "コンセプト",
+    "gallery": "アミューズメント",
+    "menu": "メニュー",
+    "access": "予約・アクセス",
+    "company": "会社概要"
+  },
+  "hero": {
+    "title": "THE CHILL",
+    "subtitle": "最高級のビリヤードと絶品の食事、\n上質な時間をここで。",
+    "cta": "店舗情報を見る"
+  },
+  "concept": {
+    "title": "CONCEPT",
+    "subtitle": "非日常を味わう極上の空間",
+    "desc1": "TK株式会社が運営する「THE CHILL」は、最高級のビリヤード設備と絶品の本格料理を同時に楽しめる、新しいスタイルのエンターテインメントレストランです。",
+    "desc2": "日常の喧騒から離れ、洗練されたラグジュアリーな空間で、大切な人との特別なひとときをお過ごしください。",
+    "desc3": "お食事のみのご利用から、貸切パーティー、アミューズメント体験まで、お客様の多様なニーズにお応えする極上のサービスを提供いたします。",
+    "hours": "営業時間",
+    "hours_val": "10:00 - 翌5:00\n年中無休",
+    "access": "アクセス",
+    "access_val": "埼玉県川口市並木3丁目13番4\nダイトービル2番館203",
+    "contact": "お問い合わせ"
+  },
+  "gallery": {
+    "title": "AMUSEMENT",
+    "subtitle": "ビリヤード空間",
+    "pricing_title": "ビリヤード料金体系",
+    "pricing_person": "1名様",
+    "pricing_price": "600円",
+    "pricing_unit": "/ 1時間",
+    "pricing_note": "※最新の設備とプロ仕様のテーブルをご用意しております。"
+  },
+  "menu": {
+    "title": "MENU",
+    "subtitle": "極上の食事と美酒"
+  },
+  "reservation": {
+    "title": "RESERVATION & ACCESS",
+    "subtitle": "ご予約・店舗情報",
+    "online": "オンライン予約",
+    "name": "お名前 (Name)",
+    "phone": "電話番号 (Phone)",
+    "people": "ご予約人数 (People)",
+    "time": "ご予約日時 (Time)",
+    "submit": "予約を送信する",
+    "success_title": "ご予約リクエストを送信しました",
+    "success_desc": "担当者より折り返しご連絡させていただきます。\n今しばらくお待ちくださいませ。",
+    "success_btn": "続けて予約する"
+  },
+  "access": {
+    "address_label": "住所",
+    "address_val": "埼玉県川口市並木3丁目13番4\nダイトービル2番館203",
+    "hours_label": "営業時間",
+    "hours_val": "10:00 - 翌5:00\n(年中無休)",
+    "phone_label": "電話番号"
+  },
+  "company": {
+    "title": "COMPANY",
+    "breadcrumb_home": "ホーム",
+    "breadcrumb_company": "会社概要",
+    "building_title": "TK株式会社 本社ビル",
+    "building_desc": "私たちTK株式会社は、エンターテインメントと飲食の融合を通じ、お客様に最高の上質空間とサービスを提供いたします。地域社会に貢献し、常に新しい価値を創造し続ける企業を目指しています。",
+    "info_title": "会社情報",
+    "info_name_label": "会社名",
+    "info_name": "TK株式会社",
+    "info_address_label": "所在地",
+    "info_address": "〒332-0034\n埼玉県川口市並木3丁目13番4 ダイトービル2番館203",
+    "info_date_label": "設立",
+    "info_date": "令和５年12月２５日",
+    "info_capital_label": "資本金",
+    "info_capital": "900万円",
+    "info_ceo_label": "代表取締役",
+    "info_ceo": "中里 嘉孝",
+    "info_license_label": "飲食店営業許可",
+    "info_license": "埼玉県川口市指令保衛食 第2310647号",
+    "info_purpose_label": "目的",
+    "contact_title": "お問い合わせ",
+    "contact_desc": "ご不明な点やご相談がございましたら、下記フォームよりお気軽にお問い合わせください。",
+    "contact_name": "お名前 (Name)",
+    "contact_email": "メールアドレス (Email)",
+    "contact_phone": "電話番号 (Phone)",
+    "contact_type": "お問い合わせ種別 (Inquiry Type)",
+    "contact_type_placeholder": "選択してください",
+    "contact_type_option1": "サービスについて",
+    "contact_type_option2": "協業・取材について",
+    "contact_type_option3": "その他",
+    "contact_message": "お問い合わせ内容 (Message)",
+    "contact_submit": "送信する",
+    "contact_success_title": "お問い合わせを送信しました",
+    "contact_success_desc": "お問い合わせありがとうございます。\n担当者より折り返しご連絡させていただきますので、今しばらくお待ちくださいませ。",
+    "contact_success_btn": "別のお問い合わせをする"
+  },
+  "footer": {
+    "company": "運営: TK株式会社",
+    "address1": "〒332-0034",
+    "address2": "埼玉県川口市並木3丁目13番4\nダイトービル2番館203",
+    "rights": "© 2024 THE CHILL. All rights reserved."
+  },
+  "lang": {
+    "prompt_msg": "Are you reading in English? Do you want to switch the website language to English?",
+    "yes": "Yes, switch language",
+    "no": "No, keep Japanese"
+  },
+  "meta": {
+    "meta_title": "THE CHILL | TK株式会社",
+    "meta_desc": "埼玉県川口市の最高級ビリヤード＆エンターテインメントレストラン「THE CHILL」"
+  }
+}
