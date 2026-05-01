@@ -5,6 +5,8 @@ import { DictionaryProvider } from "@/components/DictionaryProvider";
 import LanguagePrompt from "@/components/LanguagePrompt";
 import "../globals.css";
 
+export const dynamic = 'force-static';
+
 const notoSansJP = Noto_Sans_JP({
   variable: "--font-sans",
   subsets: ["latin"],

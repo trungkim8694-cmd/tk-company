@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <div className="flex items-center gap-3 mb-4">
               <div className="relative w-12 h-12">
-                <Image src="/images/logo.png" alt="THE CHILL Logo" fill sizes="48px" className="object-contain" />
+                <Image src="/images/logo.webp" alt="THE CHILL Logo" fill sizes="48px" className="object-contain" />
               </div>
               <h2 className="font-serif text-3xl text-[#2A2A2A] font-bold tracking-widest">THE CHILL</h2>
             </div>

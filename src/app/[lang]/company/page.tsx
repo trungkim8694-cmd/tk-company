@@ -36,7 +36,7 @@ export default function Company() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-lg border border-black/5">
               <Image 
-                src="/images/buding.png"
+                src="/images/buding.webp"
                 alt="TK Building"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -141,7 +141,7 @@ export default function Company() {
             <h4 className="text-xl font-bold text-gold mb-6">{dict.company.info_license_label}</h4>
             <div className="relative w-full max-w-2xl mx-auto aspect-[1.4/1] rounded-md overflow-hidden shadow-md border border-gray-200 mb-8">
                <Image 
-                src="/images/eiseikyoka.jpg"
+                src="/images/eiseikyoka.webp"
                 alt="飲食店営業許可書"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"

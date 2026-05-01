@@ -55,7 +55,7 @@ export default function Header() {
           <div className="flex-shrink-0 flex items-center">
             <Link href={`/${currentLocale}`} className="flex items-center gap-3 group">
               <div className="relative w-10 h-10 md:w-12 md:h-12 transition-transform group-hover:scale-105">
-                <Image src="/images/logo.png" alt="THE CHILL Logo" fill sizes="(max-width: 768px) 40px, 48px" className="object-contain" />
+                <Image src="/images/logo.webp" alt="THE CHILL Logo" fill sizes="(max-width: 768px) 40px, 48px" className="object-contain" priority />
               </div>
               <span className="hidden md:block font-serif text-2xl font-bold tracking-widest text-[#2A2A2A]">
                 THE CHILL

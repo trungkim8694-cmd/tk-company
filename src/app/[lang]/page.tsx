@@ -26,17 +26,17 @@ export default function Home() {
   };
 
   const spaceImages = [
-    "khonggianquan1.jpg", "khonggianquan2.jpg", "khonggianquan3.jpg",
-    "khonggianquan4.jpg", "khonggianquan5.jpg", "khonggianquan6.jpg",
-    "kg8.jpg", "kg9.jpg", "kg10.jpg"
+    "khonggianquan1.webp", "khonggianquan2.webp", "khonggianquan3.webp",
+    "khonggianquan4.webp", "khonggianquan5.webp", "khonggianquan6.webp",
+    "kg8.webp", "kg9.webp", "kg10.webp"
   ];
 
   const foodImages = [
-    "mn1.jpg", "mn2.jpg", "mn3.jpg", "mn4.jpg", "mn5.jpg", 
-    "mn6.jpg", "mn7.jpg", "mn8.jpg", "mn9.jpg", "mn10.jpg"
+    "mn1.webp", "mn2.webp", "mn3.webp", "mn4.webp", "mn5.webp", 
+    "mn6.webp", "mn7.webp", "mn8.webp", "mn9.webp", "mn10.webp"
   ];
 
-  const drinkImages = Array.from({length: 15}, (_, i) => `du${i+1}.jpg`);
+  const drinkImages = Array.from({length: 15}, (_, i) => `du${i+1}.webp`);
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-between text-foreground">
@@ -62,7 +62,7 @@ export default function Home() {
       <section id="home" className="relative w-full h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/khong-gian-quan/khonggianquan.jpg"
+            src="/images/khong-gian-quan/khonggianquan.webp"
             alt="The Chill Interior"
             fill
             className="object-cover"
